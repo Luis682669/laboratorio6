@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Los viajes de Elba</title>
+    <link rel="stylesheet" href="CSS/lab6.css">
+</head>
+<body>
+    <div id="contenedor">
+        <header id="header">
+            <h1>Contacto</h1>
+            <p class="lead">Escríbenos para más información.</p>
+        </header>
+        <nav id="barra">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="fotos.html">Fotos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="contenido">
+            <form>
+                <fieldset>
+                    <label for="nombre">Nombre:
+                        <input type="text" id="nombre" name="nombre" required>
+                    </label>
+                    <label for="email">Email:
+                        <input type="email" id="email" name="email" required>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="condiciones" required>
+                        Acepto las condiciones de la suscripción
+                    </label>
+                    <input type="submit" value="Enviar">
+                </fieldset>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
